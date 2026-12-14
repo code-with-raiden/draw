@@ -19,4 +19,4 @@ if not path.exists():
     st.stop()
 
 html = path.read_text(encoding="utf-8")
-components.html(html, height=800, scrolling=False)
+components.html(html, height=700, scrolling=False)
